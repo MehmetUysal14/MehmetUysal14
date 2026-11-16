@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+The profile is under construction 🛠️
+Stay Tuned!
+
 <!--
 **MehmetUysal14/MehmetUysal14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
