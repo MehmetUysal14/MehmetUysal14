@@ -30,6 +30,7 @@ Movies and series, billiards, and a good drive.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mehmet_Uysal-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mehmetuysal14/)
 [![Medium](https://img.shields.io/badge/Medium-Articles-12100E?style=flat&logo=medium&logoColor=white)](https://medium.com/@brilliancecommunity)
+[![Email](https://img.shields.io/badge/Email-mehmetuysal14@hotmail.com-0078D4?style=flat&logo=microsoftoutlook&logoColor=white)](mailto:mehmetuysal14@hotmail.com)
 <!--
 **MehmetUysal14/MehmetUysal14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
