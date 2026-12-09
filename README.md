@@ -1,78 +1,35 @@
-<div align="center">
+# Hi, I'm Mehmet Uysal 👋
 
-# Mehmet Uysal
-
-**Software Developer · Backend & API Architecture**
-**Yazılım Geliştirici · Backend & API Mimarisi**
-
-[LinkedIn](https://www.linkedin.com/in/mehmetuysal14/) &nbsp;·&nbsp; [Medium](https://medium.com/@brilliancecommunity)
-
-</div>
+Software developer and student, focused on backend development and API design.
 
 ---
 
-## 👋 About · Hakkımda
+### What I Do
 
-**EN** — I'm a student and software developer focused on building clean, scalable backends. My main goal right now is to master **API architecture with C#**, while exploring microservices, SaaS products, and the intersection of software with AI and data analysis.
+I build backend systems with C# and ASP.NET, and I'm currently focused on getting API architecture right: clean, scalable and maintainable. I'm also interested in SaaS products, microservices, and the places where software meets AI and data analysis.
 
-**TR** — Temiz ve ölçeklenebilir backend sistemleri geliştirmeye odaklanan bir öğrenci ve yazılım geliştiricisiyim. Şu anki ana hedefim **C# ile API mimarisini** tam anlamıyla oturtmak; bunun yanında mikroservisleri, SaaS ürünlerini, yapay zekâ ve veri analizi ile yazılımın kesişimini keşfediyorum.
-
----
-
-## 🧰 Tech · Teknolojiler
-
-| | |
-|---|---|
-| **Core · Ana** | C# · ASP.NET · MVC |
-| **Database · Veritabanı** | MSSQL |
-| **Interests · İlgi alanları** | RESTful APIs · Microservices · SaaS · AI & Model Training · Data Analysis |
-| **Exploring · Keşfettiklerim** | JavaScript ecosystem for API development · JavaScript ile API geliştirme ekosistemi |
+Stack: `C#` · `ASP.NET` · `MVC` · `MSSQL`
 
 ---
 
-## 🚀 Featured Projects · Öne Çıkan Projeler
+### What I'm Into Right Now
 
-### [SpotifyToYoutubeMusic](https://github.com/MehmetUysal14/SpotifyToYoutubeMusic)
-**EN** — A playlist synchronization tool that transfers your Spotify playlists to YouTube Music.
-**TR** — Spotify çalma listelerini YouTube Music'e aktaran bir playlist eşzamanlama aracı.
-
-<!-- TODO: Teknolojiler ekle, örn: **Stack:** ... -->
-
-### [Green Wave Predictor](https://github.com/MehmetUysal14/REPO-ADI)
-**EN** — A GLOSA-inspired application that predicts traffic light phase durations to enable green-wave driving.
-**TR** — GLOSA'dan ilham alan, yeşil dalga sürüşü için trafik ışığı sürelerini tahmin eden uygulama.
-
-<!-- TODO: Proje adını, repo linkini ve teknolojileri güncelle -->
-
-### [Virtual Co-working Room](https://github.com/MehmetUysal14/REPO-ADI)
-**EN** — A real-time virtual workspace built for remote teammates to work together.
-**TR** — Uzaktan çalışan kişiler için geliştirilmiş, gerçek zamanlı sanal çalışma odası.
-
-<!-- TODO: Proje adını, repo linkini ve teknolojileri güncelle -->
+- Deepening my API architecture skills with C#
+- Exploring the JavaScript ecosystem for API development
+- Experimenting with AI, model training and data analysis
 
 ---
 
-## 📝 Writing · Yazılar
+### Beyond Code
 
-I write about software and technology on [Medium](https://medium.com/@brilliancecommunity).
-Yazılım ve teknoloji üzerine yazılarımı [Medium](https://medium.com/@brilliancecommunity)'da paylaşıyorum.
-
----
-
-## 🎬 Beyond Code · Kodun Dışında
-
-Movies & series · Billiards · Driving
-Film & dizi · Bilardo · Araba kullanmak
+Movies and series, billiards, and a good drive.
 
 ---
 
-<div align="center">
+### Get in Touch
 
-**Let's connect · Bağlantıda kalalım**
-
-[LinkedIn](https://www.linkedin.com/in/mehmetuysal14/) &nbsp;·&nbsp; [Medium](https://medium.com/@brilliancecommunity)
-
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mehmet_Uysal-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mehmetuysal14/)
+[![Medium](https://img.shields.io/badge/Medium-Articles-12100E?style=flat&logo=medium&logoColor=white)](https://medium.com/@brilliancecommunity)
 <!--
 **MehmetUysal14/MehmetUysal14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
